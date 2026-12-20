@@ -1,0 +1,15 @@
+{
+  "title": "AEV: aperiodic exponent variability analysis",
+  "upload_type": "software",
+  "description": "Python implementation of aperiodic exponent variability (AEV) analysis. The aperiodic exponent of the EEG power spectrum is estimated in consecutive short epochs, and the temporal structure of the resulting exponent series is described with detrended fluctuation analysis and the area-based fractal complexity loss parameters dS1, dS2 and TdS, together with shuffled and white-noise references and lag-resolved autocorrelation.",
+  "creators": [
+    {"name": "Özel, Hasan Fehmi", "orcid": "0000-0003-1676-0648", "affiliation": "Manisa Celal Bayar University"},
+    {"name": "Kazdağlı, Hasan", "affiliation": "İzmir University of Economics"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["EEG", "aperiodic exponent", "spectral parameterization", "detrended fluctuation analysis", "fractal complexity loss"],
+  "related_identifiers": [
+    {"identifier": "10.1088/2057-1976/acd254", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}
