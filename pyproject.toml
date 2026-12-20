@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aev"
+version = "1.0.0"
+description = "Aperiodic exponent variability (AEV) analysis of EEG: epoch-wise aperiodic exponent, DFA and fractal complexity loss parameters"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "Hasan Fehmi Özel"}, {name = "Hasan Kazdağlı"}]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "specparam>=2.0.0rc3"]
+keywords = ["EEG", "aperiodic exponent", "detrended fluctuation analysis", "complexity"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+
+[project.urls]
+Repository = "https://github.com/diferansiyel1/aev-analysis"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
