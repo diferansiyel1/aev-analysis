@@ -9,7 +9,7 @@ description = "Aperiodic exponent variability (AEV) analysis of EEG: epoch-wise 
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.10"
-authors = [{name = "Hasan Fehmi Özel"}, {name = "Hasan Kazdağlı"}]
+authors = [{name = "Hasan Fehmi Özel"}]
 dependencies = ["numpy>=1.24", "scipy>=1.10", "specparam>=2.0.0rc3"]
 keywords = ["EEG", "aperiodic exponent", "detrended fluctuation analysis", "complexity"]
 classifiers = [
