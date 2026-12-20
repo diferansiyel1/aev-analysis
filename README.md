@@ -1,5 +1,7 @@
 # AEV: aperiodic exponent variability analysis
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25462194.svg)](https://doi.org/10.5281/zenodo.25462194)
+
 AEV is a Python implementation of an analysis that describes how the aperiodic (1/f-like) exponent of the EEG power spectrum fluctuates from one short epoch to the next. A recording is cut into consecutive epochs, and the aperiodic exponent is estimated in each epoch. This turns the recording into an exponent series with one value per epoch. The temporal structure of that series is then summarised with detrended fluctuation analysis (DFA) and with the area-based fractal complexity loss parameters dS1, dS2 and TdS (Özel and Kazdağlı, 2023).
 
 The mean aperiodic exponent of a recording describes the average spectral slope. AEV asks a different question: are successive values independent of each other, or does a deviation in one epoch carry over into the following epochs?
@@ -170,7 +172,12 @@ The tests check the following:
 
 ## How to cite
 
-Please cite the archived release of this software (see `CITATION.cff` and the Zenodo record linked to this repository) and the paper that defines the complexity loss parameters:
+Please cite the archived release of this software and the paper that defines the complexity loss parameters:
+
+Özel HF. AEV: aperiodic exponent variability analysis (version 1.0.0). Zenodo; 2026. https://doi.org/10.5281/zenodo.25462195
+
+The DOI https://doi.org/10.5281/zenodo.25462194 always resolves to the latest release.
+
 
 Özel HF, Kazdağlı H. A simple approach to determine loss of physiological complexity in heart rate series. *Biomedical Physics & Engineering Express*. 2023;9:045015. https://doi.org/10.1088/2057-1976/acd254
 

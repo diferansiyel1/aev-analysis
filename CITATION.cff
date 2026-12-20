@@ -3,6 +3,14 @@ message: "If you use this software, please cite the archived release below and t
 title: "AEV: aperiodic exponent variability analysis"
 version: 1.0.0
 date-released: 2026-12-20
+doi: "10.5281/zenodo.25462195"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25462194"
+    description: "Concept DOI, resolves to the latest release"
+  - type: doi
+    value: "10.5281/zenodo.25462195"
+    description: "Version 1.0.0"
 license: MIT
 repository-code: "https://github.com/diferansiyel1/aev-analysis"
 authors:
